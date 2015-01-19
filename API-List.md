@@ -29,3 +29,27 @@ Method : DELETE
 Method : POST  
 Param: email, password  
 [http://localhost:8000/api/v1/user/login](http://localhost:8000/api/v1/user/login)
+
+**Request Verification Token(Email verification/ Forgot password)**  
+Method : POST  
+Param: email, sector("email-verification" / "forgot-password")
+[http://localhost:8000/api/v1/auth/request-token](http://localhost:8000/api/v1/auth/request-token)
+
+**Email Verification**  
+Method : GET  
+[http://localhost:8000/api/v1/auth/{token}/verify/{id}](http://localhost:8000/api/v1/auth/{token}/verify/{id})
+
+**Change old password**  
+Method : POST  
+Param: id, token, password
+[http://localhost:8000/api/v1/auth/change-password](http://localhost:8000/api/v1/auth/change-password)
+
+**Get all country**  
+Method : GET 
+Param: 
+[http://localhost:8000/api/v1/country/get-country](http://localhost:8000/api/v1/country/get-country)
+
+**Get all city of selected country**  
+Method : POST 
+Param: country_id
+[http://localhost:8000/api/v1/city/get-city](http://localhost:8000/api/v1/city/get-city)

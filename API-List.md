@@ -42,14 +42,17 @@ Method : GET
 **Change old password**  
 Method : POST  
 Param: id, token, password
+
 [http://localhost:8000/api/v1/auth/change-password](http://localhost:8000/api/v1/auth/change-password)
 
 **Get all country**  
 Method : GET 
 Param: 
+
 [http://localhost:8000/api/v1/country/get-country](http://localhost:8000/api/v1/country/get-country)
 
 **Get all city of selected country**  
 Method : POST 
 Param: country_id
+
 [http://localhost:8000/api/v1/city/get-city](http://localhost:8000/api/v1/city/get-city)

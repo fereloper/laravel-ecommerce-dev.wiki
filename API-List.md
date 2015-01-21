@@ -5,7 +5,7 @@ Method : GET
 
 **Create user**  
 Method : POST                                                           
-Param: name, email, password  
+Param: first_name, last_name, email, password  
 [http://localhost:8000/api/v1/user](http://localhost:8000/api/v1/user)
 
 **Get user**  
